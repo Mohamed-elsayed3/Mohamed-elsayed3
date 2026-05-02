@@ -27,7 +27,7 @@ I am a **Software Developer** specialized in **.NET Backend Development**.
 </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postman,figma,visualstudio,vscode,obsidian" />
+    <img src="https://skillicons.dev/icons?i=postman,figma,visualstudio,vscode,obsidian,docker" />
   </a>
 </p>
 
