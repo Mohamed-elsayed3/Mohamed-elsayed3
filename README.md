@@ -1,5 +1,5 @@
 # Hi there! This is Mohamad 🐐
-I am a **Software Developer** specialized in **.NET Backend Development**.
+I am a **Software Engineer** specialized in **.NET Backend Development**.
 * 🔭 I’m currently building scalable backend systems
 * 📫 Contact: **[sayed2011m@gmail.com]**
 
